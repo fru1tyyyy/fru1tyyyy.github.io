@@ -10,7 +10,7 @@
 <section class="hero" id="about">
   <div class="hero-content">
     <div class="avatar">
-      <img src="/img/pfp5.jpg" alt="Avatar" />
+      <img src="/img/pfp6.jpeg" alt="Avatar" />
     </div>
 
     <div class="intro">
